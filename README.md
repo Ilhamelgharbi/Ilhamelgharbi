@@ -60,6 +60,10 @@ Currently looking for a **6-month Data Engineering PFE internship starting Febru
 ![Apache Hudi](https://img.shields.io/badge/Apache_Hudi-0B5CFF?style=flat-square)
 ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
 ![Soda Core](https://img.shields.io/badge/Soda_Core-00B2A9?style=flat-square)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Kimball Modeling](https://img.shields.io/badge/Kimball_Modeling-555555?style=flat-square)
+![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat-square)
+![SSRS](https://img.shields.io/badge/SSRS-CC2927?style=flat-square)
 
 ### 🗄️ Databases & Storage
 
@@ -67,6 +71,9 @@ Currently looking for a **6-month Data Engineering PFE internship starting Febru
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PL%2FSQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat-square)
 
 ### 🏗️ DevOps, Infrastructure & Automation
 
@@ -75,6 +82,10 @@ Currently looking for a **6-month Data Engineering PFE internship starting Febru
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![CI%2FCD](https://img.shields.io/badge/CI%2FCD-555555?style=flat-square)
 
 ### 🤖 AI, Machine Learning & GenAI
 
@@ -88,6 +99,8 @@ Currently looking for a **6-month Data Engineering PFE internship starting Febru
 ![XGBoost](https://img.shields.io/badge/XGBoost-EC6C00?style=flat-square)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![NLP](https://img.shields.io/badge/NLP-6E40C9?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-6E40C9?style=flat-square)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white)
 
 ### 💻 Backend & Development
 
@@ -111,50 +124,46 @@ A selection of projects focused on data engineering, cloud architectures, distri
 
 [**View Repository →**](https://github.com/Ilhamelgharbi/gcp-realtime-comment-analytics)
 
-A cloud-based streaming data pipeline that collects YouTube data, processes incoming events and stores results in BigQuery, with an automated sentiment-analysis workflow.
+A streaming data pipeline that analyses the sentiment of YouTube comments on Google Cloud, from ingestion to scoring in BigQuery.
 
 **Key components:**
 
-- Event-driven ingestion with Cloud Functions and Pub/Sub.
-- Stream processing using Apache Beam and Dataflow.
-- BigQuery for analytical storage.
-- Workflow orchestration with Cloud Composer.
-- Infrastructure provisioning using Terraform.
+- Event-driven ingestion with Cloud Run Functions and Pub/Sub, stream processing with Apache Beam on Dataflow.
+- Hourly Airflow DAGs on Cloud Composer for data collection and sentiment scoring (Natural Language API).
+- 46 GCP resources provisioned with Terraform, with scoring automated through Jenkins on every `git push`.
+- Duplicate detection in SQL and a MERGE-based deduplication strategy.
 
-**Stack:** GCP · Python · Pub/Sub · Dataflow · BigQuery · Cloud Composer · Terraform · Ansible
+**Stack:** Python · Cloud Run Functions · Pub/Sub · Dataflow · Apache Beam · BigQuery · Natural Language API · Cloud Composer · Terraform · Ansible · Jenkins
 
 ### 2. GastroFlow — AI-Powered Restaurant Data Platform
 
 [**View Repository →**](https://github.com/Ilhamelgharbi/GastroFlow-AI-Powered-Restaurant-Data-Platform)
 
-An end-to-end data platform processing 7 restaurant datasets containing approximately 35 million records, transforming raw data into an analytical BigQuery warehouse.
+An end-to-end data and AI platform on GCP that ingests 7 CSV files (about 35 M rows) into a Cloud Storage data lake, then loads and models them in BigQuery.
 
 **Key components:**
 
-- Data ingestion and storage using Google Cloud Storage.
-- BigQuery warehouse with raw and analytical layers.
-- Data transformation and modelling with dbt.
-- Incremental models, snapshots and data-quality tests.
-- Gemini-powered review analysis and natural-language-to-SQL capabilities.
-- Infrastructure as Code with Terraform.
+- Python ingestion to Cloud Storage and BigQuery, with GCP provisioned using Terraform.
+- 13 Airflow tasks orchestrated on Cloud Composer.
+- Star-schema modelling with 19 dbt models, including 2 incremental facts (merge), 6 marts (sales, restaurants, deliveries, customers), 2 SCD2 snapshots and 16 data-quality tests.
+- AI layer: sentiment and category extraction on 200 reviews, a RAG chatbot and Text-to-SQL over the 6 marts.
 
-**Stack:** GCP · BigQuery · GCS · dbt · Airflow · Gemini · Terraform · GitHub Actions
+**Stack:** Python · SQL · GCP · BigQuery · GCS · dbt · Airflow · Cloud Composer · Terraform · RAG · Gemini
 
 ### 3. YouTube ELT Pipeline
 
 [**View Repository →**](https://github.com/Ilhamelgharbi/youtube-elt-pipeline)
 
-An automated ELT pipeline designed to extract, transform and maintain structured YouTube data through orchestrated workflows.
+An automated ELT pipeline that ingests daily data from the YouTube API (900 videos) into PostgreSQL through orchestrated workflows.
 
 **Key components:**
 
-- Three chained Airflow DAGs.
-- Staging and Core data layers.
-- UPSERT and DELETE handling.
-- Data-quality validation with 54 checks.
-- Containerized execution and CI/CD.
+- Three chained Airflow DAGs with Staging and Core layers.
+- 54 Soda Core data-quality checks on every load (duplicates, freshness).
+- Idempotent reloads with UPSERT.
+- CI with lint, tests and Docker build via GitHub Actions.
 
-**Stack:** Python · PostgreSQL · Apache Airflow · Soda Core · Docker · GitHub Actions
+**Stack:** Python · Airflow · PostgreSQL · SQL · Soda Core · Docker · GitHub Actions
 
 ### 4. University Research Data Platform
 
@@ -177,18 +186,16 @@ A research-publication data platform built around OpenAlex data, combining distr
 
 [**View Repository →**](https://github.com/Ilhamelgharbi/meditrack-project)
 
-An AI-powered healthcare assistant combining retrieval-augmented generation, multi-agent workflows and a full-stack application.
+An AI-powered healthcare web application built as the final project of the Simplon Maghreb DevIA01 training (Nov 2025 – Jan 2026).
 
 **Key components:**
 
-- RAG-based knowledge retrieval using FAISS.
-- Multi-agent orchestration with LangGraph.
-- Backend APIs with FastAPI.
-- React and TypeScript frontend.
-- Relational database with 13 tables.
-- Automated testing with 362 tests.
+- LangChain AI agents querying the database through 43 tools (patient and admin), plus a RAG layer with FAISS grounding medical answers in an encyclopedia.
+- Pill identification from photos (CLIP, vision LLM, FDA data).
+- Voice and WhatsApp alerts, FastAPI backend and React frontend.
+- 362 automated tests with pytest.
 
-**Stack:** Python · LangChain · LangGraph · FAISS · FastAPI · React · TypeScript · Docker
+**Stack:** Python · FastAPI · React · LangChain · FAISS · CLIP · Groq · SQLAlchemy · JWT · Twilio · pytest
 
 ### 6. Football Analytics Pipeline
 
@@ -231,7 +238,7 @@ Currently exploring: Google ADK, AI agents and modern cloud data architectures.
 
 - Arabic — Native
 - French — B2
-- English — B2
+- English — C1
 - Italian — A1
 
 ---
