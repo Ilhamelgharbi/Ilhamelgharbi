@@ -106,10 +106,10 @@ Data Engineering student focused on **GCP, batch and streaming pipelines, dbt, A
 ## 🏗️ Architecture Highlights
 
 ### GCP Real-Time Comment Analytics
-<img src="assets/gcp-realtime-architecture.png" alt="Architecture of the GCP Real-Time Comment Analytics pipeline" width="600">
+<img src="gcp-realtime-architecture.png" alt="Architecture of the GCP Real-Time Comment Analytics pipeline" width="600">
 
 ### GastroFlow — AI-Powered Restaurant Analytics
-<img src="assets/gastroflow-architecture.png" alt="Architecture of the GastroFlow platform on Google Cloud" width="600">
+<img src="gastroflow-architecture.png" alt="Architecture of the GastroFlow platform on Google Cloud" width="600">
 
 ## 🎓 Education & Learning
 
