@@ -2,15 +2,9 @@
 
 ### Data Engineer | GCP | Big Data | Cloud Data Platforms
 
-🎓 Master's student in Big Data & Cloud Computing at Université Hassan II, Casablanca, Morocco.
+🎓 Master's student in Big Data & Cloud Computing, Université Hassan II — 📍 Casablanca, Morocco
 
-I build **cloud data pipelines, batch and streaming architectures, and automated data platforms** using GCP, Python, SQL, Spark, Airflow, dbt and Terraform.
-
-I also explore **AI integration, RAG systems and AI agents** to bring intelligence to data platforms.
-
-📍 Casablanca, Morocco
-💼 **Open to a 6-month Data Engineering PFE internship in France — February 2027**
-📄 Internship agreement (*convention de stage*) available.
+💼 **Open to a 6-month Data Engineering PFE internship in France — February 2027** (internship agreement / *convention de stage* available)
 
 <p align="center">
   <a href="https://linkedin.com/in/ilham-el-gharbi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -22,19 +16,9 @@ I also explore **AI integration, RAG systems and AI agents** to bring intelligen
 
 ## 👩‍💻 About Me
 
-I'm a Data Engineering student interested in designing and building reliable data platforms, from data ingestion and processing to orchestration, transformation and analytics.
+I build **cloud data pipelines, batch and streaming architectures and automated data platforms** on GCP, from ingestion and orchestration to transformation and analytics. My experience comes from hands-on academic and personal projects, and I also explore **RAG systems and AI agents** to bring intelligence to data platforms.
 
-My experience comes from hands-on academic and personal projects involving:
-
-- **Cloud Data Engineering:** GCP, BigQuery, GCS, Pub/Sub and Dataflow.
-- **Data Processing & Transformation:** Python, SQL, PySpark, Spark and dbt.
-- **Workflow Orchestration:** Apache Airflow and Cloud Composer.
-- **Infrastructure & Automation:** Terraform, Docker and CI/CD.
-- **AI Integration:** RAG, LLMs and multi-agent applications.
-
-I'm particularly interested in cloud-native architectures, distributed data processing, lakehouse platforms and scalable data pipelines.
-
-Currently looking for a **6-month Data Engineering PFE internship starting February 2027 in France.**
+I'm particularly interested in cloud-native architectures, distributed processing, lakehouse platforms and scalable pipelines.
 
 ---
 
@@ -135,6 +119,8 @@ A streaming data pipeline that analyses the sentiment of YouTube comments on Goo
 
 **Stack:** Python · Cloud Run Functions · Pub/Sub · Dataflow · Apache Beam · BigQuery · Natural Language API · Cloud Composer · Terraform · Ansible · Jenkins
 
+<img src="gcp-realtime-architecture.png" alt="Architecture of the GCP Real-Time Comment Analytics pipeline" width="600">
+
 ### 2. GastroFlow — AI-Powered Restaurant Data Platform
 
 [**View Repository →**](https://github.com/Ilhamelgharbi/GastroFlow-AI-Powered-Restaurant-Data-Platform)
@@ -149,6 +135,8 @@ An end-to-end data and AI platform on GCP that ingests 7 CSV files (about 35 M r
 - AI layer: sentiment and category extraction on 200 reviews, a RAG chatbot and Text-to-SQL over the 6 marts.
 
 **Stack:** Python · SQL · GCP · BigQuery · GCS · dbt · Airflow · Cloud Composer · Terraform · RAG · Gemini
+
+<img src="gastroflow-architecture.png" alt="Architecture of the GastroFlow platform on Google Cloud" width="600">
 
 ### 3. YouTube ELT Pipeline
 
@@ -207,18 +195,6 @@ A data analytics project exploring football datasets using distributed data proc
 
 ---
 
-## 🏗️ Architecture Highlights
-
-### GCP Real-Time Comment Analytics
-
-<img src="assets/gcp-realtime-architecture.png" alt="Architecture of the GCP Real-Time Comment Analytics pipeline" width="600">
-
-### GastroFlow — Cloud Data Platform
-
-<img src="assets/gastroflow-architecture.png" alt="Architecture of the GastroFlow platform on Google Cloud" width="600">
-
----
-
 ## 🎓 Education & Continuous Learning
 
 - **Master's Degree — Big Data & Cloud Computing (BD2C)**
@@ -246,8 +222,6 @@ Currently exploring: Google ADK, AI agents and modern cloud data architectures.
 ## 📫 Let's Connect!
 
 Interested in discussing data engineering, cloud platforms, distributed processing, lakehouse architectures or AI-powered data applications?
-
-**I'm open to Data Engineering PFE opportunities starting February 2027 in France.**
 
 - [LinkedIn](https://linkedin.com/in/ilham-el-gharbi)
 - [GitHub](https://github.com/Ilhamelgharbi)
